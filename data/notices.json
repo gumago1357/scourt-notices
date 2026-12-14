@@ -1,7 +1,249 @@
 {
-  "updated": "2026-12-11 04:49:46",
-  "count": 527,
+  "updated": "2026-12-14 02:48:06",
+  "count": 508,
   "notices": [
+    {
+      "id": "36711",
+      "seq_id": "36711",
+      "court": "창원지방법원",
+      "org": "채무자 주식회사 만세특장의 파산관재인 변호사 권연경",
+      "title": "자산 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796977114755_171834.pdf",
+          "name": "자산매각공고문 등 (사무용 및 식당용집기, 비품 일체) (만세특장).pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796977114755_171834.pdf",
+          "local_name": "1796977114755_171834.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.04",
+      "phone": "055-716-0053",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36711&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36710",
+      "seq_id": "36710",
+      "court": "창원지방법원",
+      "org": "채무자 박정현의 파산관재인 변호사 김정아",
+      "title": "부동산 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796977038469_171718.pdf",
+          "name": "창원지방법원 2026하단183 부동산 매각공고 및 응찰서.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796977038469_171718.pdf",
+          "local_name": "1796977038469_171718.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2026.12.21",
+      "phone": "055-281-4199",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36710&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36709",
+      "seq_id": "36709",
+      "court": "서울회생법원",
+      "org": "채무자 주식회사 드림트리오 파산관재인 변호사 윤진일",
+      "title": "자산 매각 공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796975647381_165407.pdf",
+          "name": "2026-14 첨부 자산매각공고문.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796975647381_165407.pdf",
+          "local_name": "1796975647381_165407.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.11",
+      "phone": "02-3477-2011",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36709&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36708",
+      "seq_id": "36708",
+      "court": "서울회생법원",
+      "org": "채무자 박민정의 파산관재인 김소진",
+      "title": "부동산 매각 공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796975611361_165331.pdf",
+          "name": "서울회생법원 2026하단10421 부동산 매각공고 허가신청서.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796975611361_165331.pdf",
+          "local_name": "1796975611361_165331.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.06",
+      "phone": "02)407-5388",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36708&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36707",
+      "seq_id": "36707",
+      "court": "서울회생법원",
+      "org": "예창이엔씨 주식회사의 파산관재인 이기철",
+      "title": "자산 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796975466617_165106.pdf",
+          "name": "출자증권 매각 공고_(주)예창이엔씨.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796975466617_165106.pdf",
+          "local_name": "1796975466617_165106.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.04",
+      "phone": "02-595-6605",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36707&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36706",
+      "seq_id": "36706",
+      "court": "서울회생법원",
+      "org": "채무자 주식회사 카멜월드와이드 파산관재인 황인석",
+      "title": "자산 매각 공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796975426009_165026.pdf",
+          "name": "26하합1868 비품 매각 공고문.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796975426009_165026.pdf",
+          "local_name": "1796975426009_165026.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.04",
+      "phone": "02-6080-5369",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36706&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36705",
+      "seq_id": "36705",
+      "court": "수원회생법원",
+      "org": "채무자 큐오이엔씨 주식회사의 파산관재인 변호사 강신하",
+      "title": "파산재단 자산 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796970568782_152928.pdf",
+          "name": "파산재단 자산 매각공고(출자금 및 정산금) - 큐오이엔씨.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796970568782_152928.pdf",
+          "local_name": "1796970568782_152928.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.22",
+      "phone": "031-506-3322",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36705&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36704",
+      "seq_id": "36704",
+      "court": "수원회생법원",
+      "org": "채무자 주식회사 협동이엔티의 파산관재인 변호사 이재헌",
+      "title": "자동차 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796969954430_151914.pdf",
+          "name": "매각공고문(자동차).pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796969954430_151914.pdf",
+          "local_name": "1796969954430_151914.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2026.12.30",
+      "phone": "031-213-0016",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36704&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36703",
+      "seq_id": "36703",
+      "court": "의정부지방법원",
+      "org": "채무자 장근영의 파산관재인 변호사 조은진",
+      "title": "부동산 매각 및 환가포기 공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796965702325_140822.pdf",
+          "name": "의정부지방법원 2026하단20975 별첨 부동산 매각 및 환가포기 공고.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796965702325_140822.pdf",
+          "local_name": "1796965702325_140822.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2026.12.28",
+      "phone": "0318559800",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36703&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36702",
+      "seq_id": "36702",
+      "court": "의정부지방법원",
+      "org": "채무자 이경주의 파산관재인 변호사 윤재성",
+      "title": "부동산 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796963681287_133441.pdf",
+          "name": "의정부지방법원 2025하단22182 부동산 매각공고게재.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796963681287_133441.pdf",
+          "local_name": "1796963681287_133441.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.27",
+      "phone": ".",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36702&bub_cd=&searchWord=&searchOption="
+    },
+    {
+      "id": "36701",
+      "seq_id": "36701",
+      "court": "의정부지방법원",
+      "org": "채무자 양재범의 파산관재인 변호사 윤재성",
+      "title": "부동산 지분 매각공고",
+      "date": "2026.12.11",
+      "files": [
+        {
+          "id": "1796963597446_133317.pdf",
+          "name": "의정부지방법원 2026하단20374 부동산 매각공고게재pdf.pdf",
+          "url": "https://file.scourt.go.kr/AttachDownload",
+          "ext": "pdf",
+          "local": "1796963597446_133317.pdf",
+          "local_name": "1796963597446_133317.pdf",
+          "path": "011"
+        }
+      ],
+      "end_date": "2027.01.20",
+      "phone": ".",
+      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36701&bub_cd=&searchWord=&searchOption="
+    },
     {
       "id": "36700",
       "seq_id": "36700",
@@ -5107,28 +5349,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36462&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36461",
-      "seq_id": "36461",
-      "court": "대전회생법원",
-      "org": "채무자 주식회사 그릴로의 파산관재인 변호사 기은현",
-      "title": "파산재단 자산매각공고(기계장치)",
-      "date": "2026.11.30",
-      "files": [
-        {
-          "id": "1796016150720_142230.pdf",
-          "name": "2026하합7083 매각공고(기계장치).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1796016150720_142230.pdf",
-          "local_name": "1796016150720_142230.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "0427193095",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36461&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36460",
       "seq_id": "36460",
       "court": "대전회생법원",
@@ -5457,28 +5677,6 @@
       "end_date": "2026.12.18",
       "phone": "031-405-2910",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36444&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36442",
-      "seq_id": "36442",
-      "court": "서울회생법원",
-      "org": "주식회사 캠핑하자의 파산관재인 박상범",
-      "title": "자산 매각 및 포기 공고",
-      "date": "2026.11.26",
-      "files": [
-        {
-          "id": "1795678546679_163546.pdf",
-          "name": "[법원] 2026하합1796 자산매각 및 포기공고 (세부사진 삭제).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795678546679_163546.pdf",
-          "local_name": "1795678546679_163546.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-537-0397",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36442&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36441",
@@ -6359,28 +6557,6 @@
       "end_date": "2026.12.14",
       "phone": "02-595-1951",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36399&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36398",
-      "seq_id": "36398",
-      "court": "광주회생법원",
-      "org": "피상속인 망 김동석의 상속재산의 파산관재인 변호사 최두진",
-      "title": "부동산매각공고(2차)",
-      "date": "2026.11.25",
-      "files": [
-        {
-          "id": "1795568967935_100927.pdf",
-          "name": "2026하단5267부동산매각공고(2차).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795568967935_100927.pdf",
-          "local_name": "1795568967935_100927.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "0622242714",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36398&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36397",
@@ -7327,28 +7503,6 @@
       "end_date": "2027.02.01",
       "phone": "02-2135-1290",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36352&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36351",
-      "seq_id": "36351",
-      "court": "서울회생법원",
-      "org": "채무자 (주)라쎄트스튜디오의 파산관재인 변호사 이호천",
-      "title": "비품 공매 및 포기 공고",
-      "date": "2026.11.20",
-      "files": [
-        {
-          "id": "1795160564068_164244.pdf",
-          "name": "2026하합1898 (주)라쎄트스튜디오_비품 공매 및 포기 공고문.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795160564068_164244.pdf",
-          "local_name": "1795160564068_164244.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-565-9291",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36351&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36350",
@@ -8517,72 +8671,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36286&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36285",
-      "seq_id": "36285",
-      "court": "수원회생법원",
-      "org": "채무자 주식회사 이브이링크 파산관재인 변홧 김은경",
-      "title": "디자인원 및 상표권 매각공고 및 유찰조건부 환가 포기 공고",
-      "date": "2026.11.19",
-      "files": [
-        {
-          "id": "1795051322414_102202.pdf",
-          "name": "파산재단 자산(디자인권및상표권) 매각공고.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795051322414_102202.pdf",
-          "local_name": "1795051322414_102202.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-362-4002",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36285&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36284",
-      "seq_id": "36284",
-      "court": "수원회생법원",
-      "org": "채무자 주식회사 이브이링크 파산관재인 변호사 김은경",
-      "title": "특허 매각공고 및 유찰조건부 환가 포기 공고",
-      "date": "2026.11.19",
-      "files": [
-        {
-          "id": "1795051236538_102036.pdf",
-          "name": "파산재단 자산(특허) 매각공고.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795051236538_102036.pdf",
-          "local_name": "1795051236538_102036.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-362-4002",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36284&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36282",
-      "seq_id": "36282",
-      "court": "수원회생법원",
-      "org": "채무자 리포츠(주)의 파산관재인 변호사 박찬림",
-      "title": "특허권 및 소프트웨어 매각 및 포기공고",
-      "date": "2026.11.18",
-      "files": [
-        {
-          "id": "1794991033260_173713.pdf",
-          "name": "특허권 및 소프트웨어 매각 및 포기공고문.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794991033260_173713.pdf",
-          "local_name": "1794991033260_173713.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-388-7157",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36282&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36281",
       "seq_id": "36281",
       "court": "서울회생법원",
@@ -8803,28 +8891,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36265&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36262",
-      "seq_id": "36262",
-      "court": "대전회생법원",
-      "org": "채무자 빅픽쳐스 주식회사 파산관재인 문현철",
-      "title": "파산재단 자산매각공고(유형자산)",
-      "date": "2026.11.17",
-      "files": [
-        {
-          "id": "1794899909770_161829.pdf",
-          "name": "2026하합7101 매각공고(비품등).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794899909770_161829.pdf",
-          "local_name": "1794899909770_161829.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "0424881750",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36262&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36261",
       "seq_id": "36261",
       "court": "서울회생법원",
@@ -8867,50 +8933,6 @@
       "end_date": "2026.12.28",
       "phone": "02-523-5561",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36260&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36258",
-      "seq_id": "36258",
-      "court": "수원회생법원",
-      "org": "피상속인 망 윤태중의 상속재산 파산관재인 변호사 김영일",
-      "title": "자동차 매각 공고",
-      "date": "2026.11.17",
-      "files": [
-        {
-          "id": "1794897279654_153439.pdf",
-          "name": "수원회생법원 2026하단352(자동차매각공고허가신청서 ).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794897279654_153439.pdf",
-          "local_name": "1794897279654_153439.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-214-3579",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36258&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36257",
-      "seq_id": "36257",
-      "court": "대전회생법원",
-      "org": "채무자 성심건설 주식회사의 파산관재인 변호사 기은현",
-      "title": "파산재단 자산 매각공고(비품)",
-      "date": "2026.11.17",
-      "files": [
-        {
-          "id": "1794895549959_150549.pdf",
-          "name": "2026하합7122 매각공고(비품).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794895549959_150549.pdf",
-          "local_name": "1794895549959_150549.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "0427193095",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36257&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36253",
@@ -9177,28 +9199,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36233&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36229",
-      "seq_id": "36229",
-      "court": "수원회생법원",
-      "org": "채무자 이미정의 파산관재인 변호사 이해기",
-      "title": "자산매각공고",
-      "date": "2026.11.16",
-      "files": [
-        {
-          "id": "1794804209175_134329.pdf",
-          "name": "수원회생법원 2024하단10196 부동산 매각공고 허가신청 첨부.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794804209175_134329.pdf",
-          "local_name": "1794804209175_134329.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-305-0002",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36229&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36226",
       "seq_id": "36226",
       "court": "서울회생법원",
@@ -9307,28 +9307,6 @@
       "end_date": "2026.12.16",
       "phone": "031-211-3739",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36221&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36220",
-      "seq_id": "36220",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 오딘스 파산관재인 황인석",
-      "title": "자산 매각 공고",
-      "date": "2026.11.13",
-      "files": [
-        {
-          "id": "1794556549447_165549.pdf",
-          "name": "(주)오딘스(2026하합1568) 상표권 매각 공고문.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794556549447_165549.pdf",
-          "local_name": "1794556549447_165549.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-6080-5369",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36220&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36219",
@@ -9485,28 +9463,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36210&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36209",
-      "seq_id": "36209",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 어메이징브루잉컴퍼니 파산관재인 이명헌",
-      "title": "자산(제품등) 매각 공고",
-      "date": "2026.11.12",
-      "files": [
-        {
-          "id": "1795594059329_170739.pdf",
-          "name": "26하합1264 채무자 (주)어메이징브루잉컴퍼니-261125-자산매각공고문(정정).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1795594059329_170739.pdf",
-          "local_name": "1795594059329_170739.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-591-8601",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36209&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36208",
       "seq_id": "36208",
       "court": "서울회생법원",
@@ -9615,28 +9571,6 @@
       "end_date": "2026.12.18",
       "phone": "02-786-8614",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36203&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36202",
-      "seq_id": "36202",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 미라 파산관재인 최동욱",
-      "title": "자산 매각 및 포기 공고",
-      "date": "2026.11.12",
-      "files": [
-        {
-          "id": "1794468126938_162206.pdf",
-          "name": "2026하합1261_주식회사 미라_자산매각 및 환가포기공고(상표권).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794468126938_162206.pdf",
-          "local_name": "1794468126938_162206.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-6334-0817",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36202&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36194",
@@ -9901,50 +9835,6 @@
       "end_date": "2026.12.18",
       "phone": "0515073412",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36178&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36176",
-      "seq_id": "36176",
-      "court": "수원회생법원",
-      "org": "채무자 망 김달수의 상속재산의 파산관재인 변호사 김종수",
-      "title": "채권 매각공고",
-      "date": "2026.11.11",
-      "files": [
-        {
-          "id": "1794362878319_110758.pdf",
-          "name": "수원회생법원 2026하단13469 공고문.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794362878319_110758.pdf",
-          "local_name": "1794362878319_110758.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-216-7277",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36176&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36175",
-      "seq_id": "36175",
-      "court": "수원회생법원",
-      "org": "채무자 이인선의 파산관재인 변호사 김종수",
-      "title": "채권 매각공고",
-      "date": "2026.11.11",
-      "files": [
-        {
-          "id": "1794362805704_110645.pdf",
-          "name": "수원회생법원 2026하단13323 공고문.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1794362805704_110645.pdf",
-          "local_name": "1794362805704_110645.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-216-7277",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36175&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36172",
@@ -10277,28 +10167,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36122&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36117",
-      "seq_id": "36117",
-      "court": "서울회생법원",
-      "org": "화도두꺼비왕식자재마트 주식회사의 파산관재인 안병걸",
-      "title": "매각공고",
-      "date": "2026.11.06",
-      "files": [
-        {
-          "id": "1793932339762_113219.pdf",
-          "name": "온비드 공고 양식(주식)_.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793932339762_113219.pdf",
-          "local_name": "1793932339762_113219.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02)533-1777",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36117&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36115",
       "seq_id": "36115",
       "court": "서울회생법원",
@@ -10475,28 +10343,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36102&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36097",
-      "seq_id": "36097",
-      "court": "광주회생법원",
-      "org": "채무자 박병호의 파산관재인 변호사 최명수",
-      "title": "선박매각공고",
-      "date": "2026.11.05",
-      "files": [
-        {
-          "id": "1793863520512_162520.pdf",
-          "name": "26하단5714선박매각공고.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793863520512_162520.pdf",
-          "local_name": "1793863520512_162520.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "01031627705",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36097&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36086",
       "seq_id": "36086",
       "court": "부산회생법원",
@@ -10649,28 +10495,6 @@
       "end_date": "2027.01.29",
       "phone": "031-215-0784",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36064&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36063",
-      "seq_id": "36063",
-      "court": "인천지방법원",
-      "org": "채무자 망 최창호의 상속재산의 파산관재인 변호사 최승철",
-      "title": "부동산 매각공고",
-      "date": "2026.11.04",
-      "files": [
-        {
-          "id": "1793768957178_140917.pdf",
-          "name": "인천지방법원 2023하단102092 부동산 매각 공고등 신청서.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793768957178_140917.pdf",
-          "local_name": "1793768957178_140917.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "0322139525",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36063&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "36062",
@@ -10915,28 +10739,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36027&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36025",
-      "seq_id": "36025",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 다음앤큐큐 파산관재인 변호사 윤문희",
-      "title": "유형 자산 매각 공고",
-      "date": "2026.11.02",
-      "files": [
-        {
-          "id": "1793594511650_134151.pdf",
-          "name": "유형자산(중고 파렛트) 매각공고문_2026하합1343 (주)다음앤큐큐.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793594511650_134151.pdf",
-          "local_name": "1793594511650_134151.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-786-8614",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36025&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36023",
       "seq_id": "36023",
       "court": "서울회생법원",
@@ -10959,116 +10761,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36023&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "36018",
-      "seq_id": "36018",
-      "court": "수원회생법원",
-      "org": "채무자 망 박정오의 상속재산 파산관재인 변호사 김동성",
-      "title": "부동산매각공고",
-      "date": "2026.11.02",
-      "files": [
-        {
-          "id": "1793578759446_091919.pdf",
-          "name": "수원회생법원 2023하단11175 부동산매각공고문및입찰서.pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793578759446_091919.pdf",
-          "local_name": "1793578759446_091919.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-214-1559",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36018&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36017",
-      "seq_id": "36017",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 오드리리테일 파산관재인 최성일",
-      "title": "자산 매각 및 포기 공고",
-      "date": "2026.10.30",
-      "files": [
-        {
-          "id": "1793349770808_174250.pdf",
-          "name": "26하합1829 자산매각 및 환가포기 공고(상품).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793349770808_174250.pdf",
-          "local_name": "1793349770808_174250.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-2251-7527",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36017&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36016",
-      "seq_id": "36016",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 오드리리테일 파산관재인 최성일",
-      "title": "자산 매각 공고",
-      "date": "2026.10.30",
-      "files": [
-        {
-          "id": "1793349654134_174054.pdf",
-          "name": "26하합1829 자산매각공고(작업설비자산).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793349654134_174054.pdf",
-          "local_name": "1793349654134_174054.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-2251-7527",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36016&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36015",
-      "seq_id": "36015",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 오드리리테일 파산관재인 최성일",
-      "title": "자산 매각 공고",
-      "date": "2026.10.30",
-      "files": [
-        {
-          "id": "1793349621936_174021.pdf",
-          "name": "26하합1829 자산 매각 공고문(자동차).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793349621936_174021.pdf",
-          "local_name": "1793349621936_174021.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-2251-7527",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36015&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "36014",
-      "seq_id": "36014",
-      "court": "서울회생법원",
-      "org": "채무자 주식회사 오드리리테일 파산관재인 최성일",
-      "title": "자산 매각 공고",
-      "date": "2026.10.30",
-      "files": [
-        {
-          "id": "1793349578148_173938.pdf",
-          "name": "26하합1829 자산 매각 공고(비품).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793349578148_173938.pdf",
-          "local_name": "1793349578148_173938.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-2251-7527",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36014&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "36002",
       "seq_id": "36002",
       "court": "서울회생법원",
@@ -11089,28 +10781,6 @@
       "end_date": "2026.12.14",
       "phone": "02-6204-2191",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=36002&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "35995",
-      "seq_id": "35995",
-      "court": "서울회생법원",
-      "org": "채무자 조항우의 파산관재인 이창훈",
-      "title": "부동산 매각 공고",
-      "date": "2026.10.30",
-      "files": [
-        {
-          "id": "1793347950573_171230.pdf",
-          "name": "부동산 매각공고(2023하단105656_채무자 조항우) .pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793347950573_171230.pdf",
-          "local_name": "1793347950573_171230.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-2183-5532",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35995&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "35984",
@@ -11201,28 +10871,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35928&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "35921",
-      "seq_id": "35921",
-      "court": "서울회생법원",
-      "org": "정막심의 파산관재인 변호사 강승범",
-      "title": "부동산 매각 공고",
-      "date": "2026.10.26",
-      "files": [
-        {
-          "id": "1793003577056_173257.pdf",
-          "name": "서울회생법원 2026하단7272 부동산매각공고문(정막심).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1793003577056_173257.pdf",
-          "local_name": "1793003577056_173257.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-595-0001",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35921&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "35920",
       "seq_id": "35920",
       "court": "서울회생법원",
@@ -11287,28 +10935,6 @@
       "end_date": "2027.01.07",
       "phone": "02-592-5200",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35918&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "35908",
-      "seq_id": "35908",
-      "court": "수원회생법원",
-      "org": "채무자 주식회사 엔토스의  파산관재인 변호사 강신하",
-      "title": "파산재단 자산 매각공고",
-      "date": "2026.10.26",
-      "files": [
-        {
-          "id": "1792990139941_134859.hwp",
-          "name": "파산재단 자산 매각공고.hwp",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "hwp",
-          "local": "1792990139941_134859.hwp",
-          "local_name": "1792990139941_134859.hwp",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "031-506-3322",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35908&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "35868",
@@ -11399,28 +11025,6 @@
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35811&bub_cd=&searchWord=&searchOption="
     },
     {
-      "id": "35796",
-      "seq_id": "35796",
-      "court": "수원회생법원",
-      "org": "채무자의 파산관재인 공인회계사 이상욱",
-      "title": "부동산 매각공고",
-      "date": "2026.10.19",
-      "files": [
-        {
-          "id": "1792370547876_094227.pdf",
-          "name": "수원회생법원 2026하단12108 2-1. 부동산매각공고(별지).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1792370547876_094227.pdf",
-          "local_name": "1792370547876_094227.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-561-9091",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35796&bub_cd=&searchWord=&searchOption="
-    },
-    {
       "id": "35786",
       "seq_id": "35786",
       "court": "서울회생법원",
@@ -11485,28 +11089,6 @@
       "end_date": "2026.12.25",
       "phone": "02-587-9274",
       "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35757&bub_cd=&searchWord=&searchOption="
-    },
-    {
-      "id": "35743",
-      "seq_id": "35743",
-      "court": "수원회생법원",
-      "org": "채무자의 파산관재인 공인회계사 이상욱",
-      "title": "부동산 매각공고",
-      "date": "2026.10.14",
-      "files": [
-        {
-          "id": "1791966569497_172929.pdf",
-          "name": "수원회생법원 2026하단10822 2-1. 부동산매각공고(별지).pdf",
-          "url": "https://file.scourt.go.kr/AttachDownload",
-          "ext": "pdf",
-          "local": "1791966569497_172929.pdf",
-          "local_name": "1791966569497_172929.pdf",
-          "path": "011"
-        }
-      ],
-      "end_date": "2026.12.11",
-      "phone": "02-561-9091",
-      "detail_url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&seq_id=35743&bub_cd=&searchWord=&searchOption="
     },
     {
       "id": "35664",
